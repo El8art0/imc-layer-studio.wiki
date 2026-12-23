@@ -8,6 +8,16 @@ Each image is recognised by the SHA-1 of its file, a kind of fingerprint. When y
 
 A cropped, converted or re-saved image has a different fingerprint, so it counts as a new image.
 
+## Close an image
+
+Click **✕ Close** next to the image name. If nothing changed, the image closes at once. Otherwise, choose:
+
+- **Save and close**: keeps everything. The image stays in the library.
+- **Close without saving**: goes back to the work the image had when you opened it. If it was opened for the first time, nothing is kept.
+- **Cancel**: the image stays open.
+
+Strokes that you drew but did not apply are dropped when the image closes.
+
 ## The library
 
 The **Library** tab lists every image you have processed, with its date, stack and thicknesses. Search by name, stack or condition, then click **Open**.
@@ -16,8 +26,8 @@ The **Library** tab lists every image you have processed, with its date, stack a
 
 By default, the work is kept in your browser. To keep it on your PC as well:
 
-1. Open the **Library** tab and click **Choose main folder…**
-2. Choose a folder, for example `exports/images` from the zip, and allow the browser to write to it.
+1. Click **Choose folder…** in the note at the top right, or **Choose main folder…** in the **Library** tab.
+2. Choose a folder, for example the one that holds the app, and allow the browser to write to it. The browser refuses Downloads, Desktop and Documents themselves, but accepts a folder inside them.
 
 This works in Chrome and Edge. Each image then gets its own folder:
 
@@ -32,15 +42,18 @@ sample3_aged_150d_125C_d728324e/     name + first 8 characters of the SHA-1
 
 The light files are updated as you work. The pictures are written when you click **Save everything (zip)**, which writes to the folder instead of making a zip.
 
-After you restart the browser, you may have to click **Reconnect folder** to allow access again.
+Chrome and Edge withdraw the access when you reopen the page. A yellow warning then appears under the image name: click **Reconnect folder**. Until then, the work is kept in the browser, and the images you worked on are written to the folder when you reconnect.
 
 If you rename an image and open it again, the app keeps using its existing folder, under the first name.
+
+If the folder already has other work for an open image, for example from another PC, a copy of the work that gets replaced is kept in `earlier_work/`, in the folder of that image.
 
 The main folder can also hold:
 
 | Folder | Contents |
 |---|---|
 | `compilations/` | [Series reports](Compile-a-series) |
+| `exports/` | The files you export. An export never replaces an earlier one: the next one ends in `_2` |
 | `training/` | [Validated images](Training-data) and their layers |
 | `models/` | [U-Net models](U-Net-detection) you put there yourself. The app only reads them |
 
