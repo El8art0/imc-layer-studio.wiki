@@ -22,7 +22,7 @@ Where a line turns back, such as at an undercut, the thickness is the total heig
 
 ## Same numbers as Fiji
 
-The detection is a JavaScript port of the Fiji IMC Layer Panel 1.7. Both give the same thicknesses when the image, stack, scale and settings are the same.
+The detection is a JavaScript port of the Fiji IMC Layer Panel 1.7. Both give the same thicknesses when the image, stack, scale and settings are the same, for the stacks marked **(earlier method)**. The stacks that replace them, and the crimp detection, exist in MicroStrata only.
 
 ## The maths
 
